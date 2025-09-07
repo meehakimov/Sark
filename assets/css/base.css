@@ -52,7 +52,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
     font-family: "Montserrat", sans-serif;
-    background-color: var(--green);
+    background-color: var(--white);
     scroll-behavior: smooth;
 }
 
